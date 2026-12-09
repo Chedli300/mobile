@@ -1,3 +1,17 @@
 <resources>
     <string name="app_name">mobile</string>
+
+    <string name="res_titre">Gestion des réservations</string>
+    <string name="res_client">Nom du client</string>
+    <string name="res_salle">Salle</string>
+    <string name="res_date">Choisir une date</string>
+    <string name="res_ajouter">Ajouter</string>
+    <string name="res_modifier">Modifier</string>
+    <string name="res_annuler">Annuler</string>
+    <string name="res_supprimer">Supprimer</string>
+    <string name="res_enregistrer">Enregistrer</string>
+    <string name="res_liste">Réservations</string>
+    <string name="res_confirm_titre">Supprimer la réservation</string>
+    <string name="res_confirm_msg">Voulez-vous vraiment supprimer cette réservation ?</string>
+    <string name="res_non">Non</string>
 </resources>
