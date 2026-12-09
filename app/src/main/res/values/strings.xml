@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name" translatable="false">Gestion des salles</string>
+
+    <string name="log_msg">Connectez-vous à votre compte</string>
+    <string name="log_username">Nom d\'utilisateur</string>
+    <string name="log_password">Mot de passe</string>
+    <string name="log_cnx">Se connecter</string>
+    <string name="log_err_requis">Ce champ est requis</string>
+    <string name="log_err_cnx">Nom d\'utilisateur ou mot de passe incorrect !</string>
+
+    <string name="btn_ajouter">Ajouter une salle</string>
+    <string name="btn_consulter">Consulter les salles</string>
+    <string name="btn_gerer">Modifier / Supprimer</string>
+    <string name="btn_chercher">Chercher</string>
+    <string name="btn_modifier">Modifier</string>
+    <string name="btn_supprimer">Supprimer</string>
+    <string name="btn_retour">Retour</string>
+
+    <string name="salle_nom">Nom de la salle</string>
+    <string name="salle_capacite">Capacité</string>
+    <string name="salle_prix">Prix (DT)</string>
+    <string name="salle_equipements">Équipements</string>
+
+    <string name="msg_ajout">Salle ajoutée</string>
+    <string name="msg_modif">Salle modifiée</string>
+    <string name="msg_suppr">Salle supprimée</string>
+    <string name="msg_introuvable">Salle introuvable</string>
+    <string name="msg_vide">Aucune salle</string>
+    <string name="bienvenue">Bienvenue</string>
+    <string name="btn_deconnecter">Se déconnecter</string>
+    <string name="msg_existe">Cette salle existe déjà</string>
+</resources>

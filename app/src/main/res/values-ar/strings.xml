@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="log_msg">ادخل إلى حسابك</string>
+    <string name="log_username">اسم المستخدم</string>
+    <string name="log_password">كلمة السر</string>
+    <string name="log_cnx">تسجيل الدخول</string>
+    <string name="log_err_requis">هذا الحقل إجباري</string>
+    <string name="log_err_cnx">اسم المستخدم أو كلمة السر غير صحيحة</string>
+
+    <string name="btn_ajouter">إضافة قاعة</string>
+    <string name="btn_consulter">عرض القاعات</string>
+    <string name="btn_gerer">تعديل / حذف</string>
+    <string name="btn_chercher">بحث</string>
+    <string name="btn_modifier">تعديل</string>
+    <string name="btn_supprimer">حذف</string>
+    <string name="btn_retour">رجوع</string>
+
+    <string name="salle_nom">اسم القاعة</string>
+    <string name="salle_capacite">طاقة الاستيعاب</string>
+    <string name="salle_prix">السعر (دينار)</string>
+    <string name="salle_equipements">التجهيزات</string>
+
+    <string name="msg_ajout">تمت إضافة القاعة</string>
+    <string name="msg_modif">تم تعديل القاعة</string>
+    <string name="msg_suppr">تم حذف القاعة</string>
+    <string name="msg_introuvable">القاعة غير موجودة</string>
+    <string name="msg_vide">لا توجد قاعات</string>
+    <string name="msg_existe">هذه القاعة موجودة من قبل</string>
+
+    <string name="bienvenue">مرحبا</string>
+    <string name="btn_deconnecter">تسجيل الخروج</string>
+</resources>
