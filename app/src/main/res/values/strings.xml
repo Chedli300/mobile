@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">SalleFete</string>
+
+    <string name="titre_finance">Gestion financière</string>
+    <string name="sous_titre">Enregistrer un paiement</string>
+    <string name="hint_client">Nom du client</string>
+    <string name="hint_total">Prix total (TND)</string>
+    <string name="hint_montant">Montant payé (TND)</string>
+    <string name="cbx_avance">C\'est une avance</string>
+    <string name="lbl_mode">Mode de paiement</string>
+    <string name="mode_especes">Espèces</string>
+    <string name="mode_carte">Carte bancaire</string>
+    <string name="mode_enligne">En ligne</string>
+    <string name="hint_numcarte">Numéro de carte (16 chiffres)</string>
+    <string name="hint_expiration">Expiration (MM/AA)</string>
+    <string name="hint_cvv">CVV (3 chiffres)</string>
+    <string name="hint_email">Adresse e-mail</string>
+    <string name="btn_valider">Enregistrer le paiement</string>
+    <string name="btn_factures">Consulter les factures</string>
+
+    <string name="err_requis">Ce champ est requis</string>
+    <string name="err_montant">Le montant dépasse le reste à payer !</string>
+    <string name="err_zero">Le montant doit être supérieur à 0</string>
+    <string name="err_numcarte">Le numéro doit contenir 16 chiffres</string>
+    <string name="err_expiration">Format invalide (ex : 08/28)</string>
+    <string name="err_cvv">Le CVV doit contenir 3 chiffres</string>
+    <string name="err_email">E-mail invalide</string>
+
+    <string name="msg_connexion">Connexion au service de paiement...</string>
+    <string name="msg_accepte">Paiement en ligne accepté</string>
+
+    <string name="titre_facture">Facture</string>
+    <string name="btn_retour">Retour</string>
+
+    <string name="titre_liste">Liste des factures</string>
+    <string name="liste_vide">Aucune facture pour le moment</string>
+</resources>

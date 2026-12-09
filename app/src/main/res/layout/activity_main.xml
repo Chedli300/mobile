@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/pink">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/titre_finance"
+            android:textAlignment="center"
+            android:textColor="@color/red"
+            android:textSize="26sp"
+            android:textStyle="bold"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sous_titre"
+            android:textAlignment="center"
+            android:textColor="@color/red"
+            android:textSize="15sp"/>
+
+        <TextView
+            android:id="@+id/txtformval"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/red"
+            android:textSize="13sp"/>
+
+        <EditText
+            android:id="@+id/editTextclient"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/inputstyle"
+            android:hint="@string/hint_client"
+            android:inputType="text"
+            android:padding="10dp"
+            android:textColor="@color/gray"/>
+
+        <TextView
+            android:id="@+id/txtclient"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/red"
+            android:textSize="12sp"/>
+
+        <EditText
+            android:id="@+id/editTexttotal"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/inputstyle"
+            android:hint="@string/hint_total"
+            android:inputType="numberDecimal"
+            android:padding="10dp"
+            android:textColor="@color/gray"/>
+
+        <TextView
+            android:id="@+id/txttotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/red"
+            android:textSize="12sp"/>
+
+        <EditText
+            android:id="@+id/editTextmontant"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/inputstyle"
+            android:hint="@string/hint_montant"
+            android:inputType="numberDecimal"
+            android:padding="10dp"
+            android:textColor="@color/gray"/>
+
+        <TextView
+            android:id="@+id/txtmontant"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/red"
+            android:textSize="12sp"/>
+
+        <CheckBox
+            android:id="@+id/cbxAvance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/cbx_avance"
+            android:textColor="@color/red"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="@string/lbl_mode"
+            android:textColor="@color/red"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <RadioGroup
+            android:id="@+id/rgMode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <RadioButton
+                android:id="@+id/rbEspeces"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:checked="true"
+                android:text="@string/mode_especes"
+                android:textColor="@color/red"/>
+
+            <RadioButton
+                android:id="@+id/rbCarte"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/mode_carte"
+                android:textColor="@color/red"/>
+
+            <RadioButton
+                android:id="@+id/rbEnLigne"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/mode_enligne"
+                android:textColor="@color/red"/>
+        </RadioGroup>
+
+        <LinearLayout
+            android:id="@+id/layoutCarte"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <EditText
+                android:id="@+id/editTextnumcarte"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/inputstyle"
+                android:hint="@string/hint_numcarte"
+                android:inputType="number"
+                android:maxLength="16"
+                android:padding="10dp"
+                android:textColor="@color/gray"/>
+
+            <TextView
+                android:id="@+id/txtnumcarte"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/red"
+                android:textSize="12sp"/>
+
+            <EditText
+                android:id="@+id/editTextexpiration"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/inputstyle"
+                android:hint="@string/hint_expiration"
+                android:inputType="text"
+                android:maxLength="5"
+                android:padding="10dp"
+                android:textColor="@color/gray"/>
+
+            <TextView
+                android:id="@+id/txtexpiration"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/red"
+                android:textSize="12sp"/>
+
+            <EditText
+                android:id="@+id/editTextcvv"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/inputstyle"
+                android:hint="@string/hint_cvv"
+                android:inputType="numberPassword"
+                android:maxLength="3"
+                android:padding="10dp"
+                android:textColor="@color/gray"/>
+
+            <TextView
+                android:id="@+id/txtcvv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/red"
+                android:textSize="12sp"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/layoutEnLigne"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <EditText
+                android:id="@+id/editTextemail"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/inputstyle"
+                android:hint="@string/hint_email"
+                android:inputType="textEmailAddress"
+                android:padding="10dp"
+                android:textColor="@color/gray"/>
+
+            <TextView
+                android:id="@+id/txtemail"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/red"
+                android:textSize="12sp"/>
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnpayer"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"
+            android:layout_marginTop="20dp"
+            android:background="@drawable/btnstyle"
+            android:text="@string/btn_valider"
+            android:textColor="@color/white"
+            android:textSize="20sp"/>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnfactures"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/btnstyle"
+            android:text="@string/btn_factures"
+            android:textColor="@color/white"
+            android:textSize="18sp"/>
+    </LinearLayout>
+</ScrollView>
